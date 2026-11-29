@@ -2,7 +2,7 @@
   "ticker": "NQ=F",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NQ%3DF/history/",
-  "last_updated_utc": "2026-11-28T16:11:12Z",
+  "last_updated_utc": "2026-11-29T16:15:55Z",
   "row_count": 30,
   "fields": [
     "Date",
@@ -287,7 +287,7 @@
       "High": 26868.75,
       "Low": 25997.5,
       "Adj Close": 26765.0,
-      "Volume": 1124020
+      "Volume": 628138
     }
   ]
 }
