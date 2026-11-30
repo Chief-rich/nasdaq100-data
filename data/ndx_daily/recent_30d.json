@@ -2,7 +2,7 @@
   "ticker": "^NDX",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5ENDX/history/",
-  "last_updated_utc": "2026-11-29T16:15:55Z",
+  "last_updated_utc": "2026-11-30T20:14:54Z",
   "row_count": 30,
   "fields": [
     "Date",
@@ -15,19 +15,10 @@
   ],
   "window": "last 30 trading days",
   "date_range": [
-    "2026-10-16",
-    "2026-11-27"
+    "2026-10-19",
+    "2026-11-30"
   ],
   "data": [
-    {
-      "Date": "2026-10-16",
-      "Open": 29797.1,
-      "Close": 29187.55,
-      "High": 29822.91,
-      "Low": 29073.29,
-      "Adj Close": 29187.55,
-      "Volume": 9505000000
-    },
     {
       "Date": "2026-10-19",
       "Open": 29539.31,
@@ -288,6 +279,15 @@
       "Low": 26166.87,
       "Adj Close": 26726.39,
       "Volume": 5545100000
+    },
+    {
+      "Date": "2026-11-30",
+      "Open": 26890.69,
+      "Close": 27050.48,
+      "High": 27186.51,
+      "Low": 26853.86,
+      "Adj Close": 27050.48,
+      "Volume": 1029016000
     }
   ]
 }
