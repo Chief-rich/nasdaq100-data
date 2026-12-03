@@ -3,8 +3,8 @@
   "source_name": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NQ%3DF/history/",
   "start_date": "2019-01-01",
-  "last_updated_utc": "2026-12-02T04:28:39Z",
-  "row_count": 1993,
+  "last_updated_utc": "2026-12-03T09:02:13Z",
+  "row_count": 1995,
   "fields": [
     "Date",
     "Open",
