@@ -3,10 +3,10 @@
   "source": "Yahoo Finance",
   "interval": "1m",
   "datetime": "2026-12-04T16:59:00-05:00",
-  "open": 26925.0,
+  "open": 26925.25,
   "high": 26937.75,
-  "low": 26925.0,
+  "low": 26918.75,
   "close": 26937.75,
-  "volume": 0,
-  "updated_at_utc": "2026-12-05T16:22:16Z"
+  "volume": 233,
+  "updated_at_utc": "2026-12-06T16:22:50Z"
 }

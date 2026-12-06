@@ -4,8 +4,8 @@
   "source_url": "https://finance.yahoo.com/quote/NQ%3DF/history/",
   "interval": "1m",
   "session": "CME near-24h (globus/overnight included)",
-  "last_updated_utc": "2026-12-05T16:22:16Z",
-  "row_count": 148038,
+  "last_updated_utc": "2026-12-06T16:22:50Z",
+  "row_count": 148046,
   "date_range": [
     "2026-07-02T00:09:00-04:00",
     "2026-12-04T16:59:00-05:00"
