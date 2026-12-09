@@ -1,8 +1,8 @@
 {
   "ticker": "NQ=F",
   "source": "Yahoo Finance",
-  "last_trading_date": "2026-12-08",
-  "open": 26923.75,
-  "close": 26736.5,
-  "updated_at_utc": "2026-12-08T19:31:37Z"
+  "last_trading_date": "2026-12-09",
+  "open": 26692.75,
+  "close": 26928.0,
+  "updated_at_utc": "2026-12-09T22:27:24Z"
 }

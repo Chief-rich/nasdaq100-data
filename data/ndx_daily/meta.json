@@ -3,8 +3,8 @@
   "source_name": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5ENDX/history/",
   "start_date": "2019-01-01",
-  "last_updated_utc": "2026-12-08T19:31:37Z",
-  "row_count": 1995,
+  "last_updated_utc": "2026-12-09T22:27:24Z",
+  "row_count": 1996,
   "fields": [
     "Date",
     "Open",
