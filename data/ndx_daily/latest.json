@@ -1,8 +1,8 @@
 {
   "ticker": "^NDX",
   "source": "Yahoo Finance",
-  "last_trading_date": "2026-12-09",
-  "open": 26573.71,
-  "close": 26852.44,
-  "updated_at_utc": "2026-12-09T22:27:24Z"
+  "last_trading_date": "2026-12-10",
+  "open": 26588.46,
+  "close": 25980.12,
+  "updated_at_utc": "2026-12-11T00:12:00Z"
 }
