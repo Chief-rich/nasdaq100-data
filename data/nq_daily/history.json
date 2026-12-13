@@ -3,7 +3,7 @@
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NQ%3DF/history/",
   "start_date": "2019-01-01",
-  "last_updated_utc": "2026-12-12T23:06:19Z",
+  "last_updated_utc": "2026-12-13T22:51:33Z",
   "row_count": 2001,
   "fields": [
     "Date",
@@ -18022,7 +18022,7 @@
       "High": 26520.75,
       "Low": 25638.25,
       "Adj Close": 26322.5,
-      "Volume": 817846
+      "Volume": 735877
     }
   ]
 }
