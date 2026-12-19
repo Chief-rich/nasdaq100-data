@@ -4,11 +4,11 @@
   "source_url": "https://finance.yahoo.com/quote/NQ%3DF/history/",
   "interval": "1m",
   "session": "CME near-24h (globus/overnight included)",
-  "last_updated_utc": "2026-12-18T13:53:43Z",
-  "row_count": 161233,
+  "last_updated_utc": "2026-12-19T13:14:58Z",
+  "row_count": 161736,
   "date_range": [
     "2026-07-02T00:09:00-04:00",
-    "2026-12-18T08:43:00-05:00"
+    "2026-12-18T16:59:00-05:00"
   ],
   "fields": [
     "Datetime",
