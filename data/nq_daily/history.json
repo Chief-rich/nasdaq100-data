@@ -3,8 +3,8 @@
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NQ%3DF/history/",
   "start_date": "2019-01-01",
-  "last_updated_utc": "2026-12-22T14:59:46Z",
-  "row_count": 2008,
+  "last_updated_utc": "2026-12-23T14:53:53Z",
+  "row_count": 2009,
   "fields": [
     "Date",
     "Open",
@@ -18076,16 +18076,25 @@
       "High": 28342.25,
       "Low": 27972.5,
       "Adj Close": 28177.5,
-      "Volume": 681155
+      "Volume": 509069
     },
     {
       "Date": "2026-12-22",
       "Open": 28165.5,
-      "Close": 27724.5,
+      "Close": 27814.5,
       "High": 28278.0,
-      "Low": 27708.5,
-      "Adj Close": 27724.5,
-      "Volume": 171056
+      "Low": 27577.75,
+      "Adj Close": 27814.5,
+      "Volume": 509069
+    },
+    {
+      "Date": "2026-12-23",
+      "Open": 27880.5,
+      "Close": 27921.5,
+      "High": 27936.25,
+      "Low": 27585.5,
+      "Adj Close": 27921.5,
+      "Volume": 153965
     }
   ]
 }
