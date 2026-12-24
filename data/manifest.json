@@ -4,7 +4,7 @@
   "description": "Nasdaq-100 market data (index ^NDX and E-mini futures NQ=F), daily and 1-minute, from Yahoo Finance.",
   "source": "Yahoo Finance",
   "raw_base": "https://raw.githubusercontent.com/Chief-rich/nasdaq100-data/main/",
-  "generated_utc": "2026-12-23T14:53:58Z",
+  "generated_utc": "2026-12-24T14:51:39Z",
   "note": "Daily data covers 2019-01-01 onward. 1-minute data is limited by Yahoo to the last ~30 days and is accumulated over time, so its history grows from the first run onward and cannot be backfilled to 2019.",
   "datasets": [
     {
@@ -15,12 +15,12 @@
       "description": "Daily OHLC, 2019-01-01 onward",
       "path": "data/ndx_daily/",
       "raw_history_csv": "https://raw.githubusercontent.com/Chief-rich/nasdaq100-data/main/data/ndx_daily/history.csv",
-      "row_count": 2005,
+      "row_count": 2007,
       "date_range": [
         "2019-01-02",
-        "2026-12-23"
+        "2026-12-24"
       ],
-      "last_updated_utc": "2026-12-23T14:53:53Z",
+      "last_updated_utc": "2026-12-24T14:51:34Z",
       "files": {
         "history.csv": "data/ndx_daily/history.csv",
         "history.json": "data/ndx_daily/history.json",
@@ -37,12 +37,12 @@
       "description": "Daily OHLC, 2019-01-01 onward",
       "path": "data/nq_daily/",
       "raw_history_csv": "https://raw.githubusercontent.com/Chief-rich/nasdaq100-data/main/data/nq_daily/history.csv",
-      "row_count": 2009,
+      "row_count": 2010,
       "date_range": [
         "2019-01-02",
-        "2026-12-23"
+        "2026-12-24"
       ],
-      "last_updated_utc": "2026-12-23T14:53:53Z",
+      "last_updated_utc": "2026-12-24T14:51:34Z",
       "files": {
         "history.csv": "data/nq_daily/history.csv",
         "history.json": "data/nq_daily/history.json",
@@ -59,12 +59,12 @@
       "description": "1-minute bars, US regular session, accumulated",
       "path": "data/ndx_1m/",
       "raw_history_csv": "https://raw.githubusercontent.com/Chief-rich/nasdaq100-data/main/data/ndx_1m/history.csv",
-      "row_count": 47032,
+      "row_count": 47420,
       "date_range": [
         "2026-07-02T09:30:00-04:00",
-        "2026-12-23T09:53:00-05:00"
+        "2026-12-24T09:51:00-05:00"
       ],
-      "last_updated_utc": "2026-12-23T14:53:54Z",
+      "last_updated_utc": "2026-12-24T14:51:35Z",
       "files": {
         "history.csv": "data/ndx_1m/history.csv",
         "latest.json": "data/ndx_1m/latest.json",
@@ -79,12 +79,12 @@
       "description": "1-minute bars, near-24h, accumulated",
       "path": "data/nq_1m/",
       "raw_history_csv": "https://raw.githubusercontent.com/Chief-rich/nasdaq100-data/main/data/nq_1m/history.csv",
-      "row_count": 165397,
+      "row_count": 166204,
       "date_range": [
         "2026-07-02T00:09:00-04:00",
-        "2026-12-23T09:43:00-05:00"
+        "2026-12-24T09:41:00-05:00"
       ],
-      "last_updated_utc": "2026-12-23T14:53:54Z",
+      "last_updated_utc": "2026-12-24T14:51:35Z",
       "files": {
         "history.csv": "data/nq_1m/history.csv",
         "latest.json": "data/nq_1m/latest.json",
