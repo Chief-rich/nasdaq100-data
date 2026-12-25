@@ -3,7 +3,7 @@
   "source_name": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NQ%3DF/history/",
   "start_date": "2019-01-01",
-  "last_updated_utc": "2026-12-24T14:51:34Z",
+  "last_updated_utc": "2026-12-25T14:47:08Z",
   "row_count": 2010,
   "fields": [
     "Date",
