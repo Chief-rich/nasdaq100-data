@@ -3,8 +3,8 @@
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5ENDX/history/",
   "start_date": "2019-01-01",
-  "last_updated_utc": "2026-12-30T15:11:22Z",
-  "row_count": 2010,
+  "last_updated_utc": "2026-12-31T15:17:48Z",
+  "row_count": 2011,
   "fields": [
     "Date",
     "Open",
@@ -18099,11 +18099,20 @@
     {
       "Date": "2026-12-30",
       "Open": 27832.73,
-      "Close": 27818.7,
+      "Close": 27555.18,
       "High": 27887.64,
-      "Low": 27769.87,
-      "Adj Close": 27818.7,
-      "Volume": 182928176
+      "Low": 27374.35,
+      "Adj Close": 27555.18,
+      "Volume": 7900280000
+    },
+    {
+      "Date": "2026-12-31",
+      "Open": 27521.29,
+      "Close": 27393.25,
+      "High": 27536.72,
+      "Low": 27321.79,
+      "Adj Close": 27393.25,
+      "Volume": 178272515
     }
   ]
 }

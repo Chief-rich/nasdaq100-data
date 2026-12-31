@@ -2,11 +2,11 @@
   "ticker": "^NDX",
   "source": "Yahoo Finance",
   "interval": "1m",
-  "datetime": "2026-12-30T10:11:00-05:00",
-  "open": 27818.7,
-  "high": 27818.7,
-  "low": 27818.7,
-  "close": 27818.7,
+  "datetime": "2026-12-31T10:17:00-05:00",
+  "open": 27393.25,
+  "high": 27393.25,
+  "low": 27393.25,
+  "close": 27393.25,
   "volume": 0,
-  "updated_at_utc": "2026-12-30T15:11:23Z"
+  "updated_at_utc": "2026-12-31T15:17:49Z"
 }
