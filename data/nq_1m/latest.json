@@ -2,11 +2,11 @@
   "ticker": "NQ=F",
   "source": "Yahoo Finance",
   "interval": "1m",
-  "datetime": "2026-12-30T10:01:00-05:00",
-  "open": 28100.75,
-  "high": 28115.0,
-  "low": 28092.5,
-  "close": 28109.5,
-  "volume": 0,
-  "updated_at_utc": "2026-12-31T15:17:49Z"
+  "datetime": "2026-12-30T23:58:00-05:00",
+  "open": 27810.0,
+  "high": 27811.5,
+  "low": 27807.25,
+  "close": 27808.0,
+  "volume": 37,
+  "updated_at_utc": "2027-01-01T15:49:48Z"
 }

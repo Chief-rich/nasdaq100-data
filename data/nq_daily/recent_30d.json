@@ -2,7 +2,7 @@
   "ticker": "NQ=F",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NQ%3DF/history/",
-  "last_updated_utc": "2026-12-31T15:17:48Z",
+  "last_updated_utc": "2027-01-01T15:49:46Z",
   "row_count": 30,
   "fields": [
     "Date",
@@ -278,16 +278,16 @@
       "High": 28196.0,
       "Low": 27631.0,
       "Adj Close": 27819.25,
-      "Volume": 384932
+      "Volume": 433104
     },
     {
       "Date": "2026-12-31",
-      "Open": 0.0,
-      "Close": 27639.0,
-      "High": 0.0,
-      "Low": 0.0,
-      "Adj Close": 27639.0,
-      "Volume": 0
+      "Open": 27810.5,
+      "Close": 27493.25,
+      "High": 27884.0,
+      "Low": 27267.0,
+      "Adj Close": 27493.25,
+      "Volume": 433104
     }
   ]
 }
